@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">rsDAWroid</string>
+    <string name="vocal_bus_title">Vocal Bus</string>
+    <string name="music_bus_title">Music Bus</string>
+    <string name="master_bus_title">Master Bus</string>
+    <string name="auto_ducking">Auto-Ducking</string>
+    <string name="stereo_reverb">Mid-Side Stereo Reverb</string>
+    <string name="center_clear">Center Clear (M/S)</string>
+    <string name="live_float">LIVE FLOAT</string>
+    <string name="audio_service_channel">Audio Engine Service</string>
+    <string name="audio_service_desc">Low-latency audio engine running in background</string>
+</resources>
